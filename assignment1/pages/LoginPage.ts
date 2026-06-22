@@ -16,7 +16,7 @@ export class LoginPage {
   }
 
   async goto(): Promise<void> {
-    await this.page.goto('/web/index.php/auth/login');
+    await this.page.goto('https://opensource-demo.orangehrmlive.com/web/index.php/auth/login');
     await expect(this.usernameInput).toBeVisible();
   }
 
